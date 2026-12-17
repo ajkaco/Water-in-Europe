@@ -1,0 +1,16 @@
+rank,country,water_use_m3_per_inhabitant,footnote_2_neighbouring_year_substitution
+1,Cyprus,107.0,True
+2,Greece,80.0,False
+3,Croatia,47.0,False
+4,Austria,44.0,False
+5,Malta,44.0,False
+6,Netherlands,43.0,True
+7,Bulgaria,40.0,True
+8,Denmark,39.0,True
+9,Hungary,39.0,False
+10,Poland,37.0,False
+11,Slovenia,36.0,False
+12,Romania,31.0,False
+13,Czechia,31.0,False
+14,Lithuania,28.0,False
+15,Latvia,18.0,False
